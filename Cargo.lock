@@ -852,7 +852,6 @@ dependencies = [
  "embassy-time",
  "embedded-io-async",
  "futures-util",
- "heapless 0.8.0",
  "heapless 0.9.3",
  "http-body-util",
  "httparse",

@@ -168,7 +168,6 @@ macro_rules! heapless_vec_from_request {
 }
 
 heapless_vec_from_request!(heapless);
-heapless_vec_from_request!(heapless_0_8);
 
 #[cfg(any(test, feature = "alloc"))]
 impl<'r, State> FromRequest<'r, State> for alloc::vec::Vec<u8> {
@@ -301,7 +300,6 @@ macro_rules! heapless_string_from_request {
 }
 
 heapless_string_from_request!(heapless);
-heapless_string_from_request!(heapless_0_8);
 
 #[cfg(any(test, feature = "alloc"))]
 impl<'r, State> FromRequest<'r, State> for alloc::string::String {
